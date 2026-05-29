@@ -1908,3 +1908,39 @@ footer span{
     max-height:62vh !important;
   }
 }
+/* NAVBAR VISIBLE EN CELULAR */
+
+@media(max-width:600px){
+
+  .navbar{
+    position:sticky !important;
+    top:0 !important;
+    padding:18px 6% !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:flex-start !important;
+    gap:16px !important;
+  }
+
+  nav{
+    display:flex !important;
+    width:100% !important;
+    gap:10px !important;
+    overflow-x:auto !important;
+    padding-bottom:6px !important;
+  }
+
+  nav a{
+    flex:0 0 auto !important;
+    font-size:.9rem !important;
+    padding:8px 12px !important;
+    border-radius:999px !important;
+    background:rgba(255,255,255,.05) !important;
+    border:1px solid rgba(255,255,255,.08) !important;
+  }
+
+  .logo{
+    font-size:2rem !important;
+  }
+
+}
