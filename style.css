@@ -1849,3 +1849,62 @@ footer span{
     padding-bottom:110px;
   }
 }
+/* FIX MOBILE KUBO */
+
+@media(max-width:600px){
+
+  .navbar{
+    position:relative !important;
+    padding:28px 8% !important;
+  }
+
+  nav{
+    display:none !important;
+  }
+
+  .page-hero{
+    min-height:auto !important;
+    padding:80px 8% 45px !important;
+  }
+
+  .page-hero h1{
+    font-size:4.8rem !important;
+    line-height:.95 !important;
+  }
+
+  .page-hero p{
+    font-size:1rem !important;
+    line-height:1.5 !important;
+  }
+
+  .menu-page{
+    padding:0 8% 120px !important;
+    grid-template-columns:1fr !important;
+  }
+
+  .menu-section{
+    padding:26px 22px !important;
+  }
+
+  .menu-section h2{
+    font-size:1.7rem !important;
+  }
+
+  .assistant-toggle{
+    width:58px !important;
+    height:58px !important;
+    font-size:1.5rem !important;
+  }
+
+  .kubo-assistant{
+    right:16px !important;
+    bottom:80px !important;
+  }
+
+  .assistant-panel{
+    width:calc(100vw - 32px) !important;
+    right:-8px !important;
+    bottom:76px !important;
+    max-height:62vh !important;
+  }
+}
