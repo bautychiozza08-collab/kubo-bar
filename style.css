@@ -1944,3 +1944,42 @@ footer span{
   }
 
 }
+/* FORCE NAV MOBILE VISIBLE */
+
+@media(max-width:700px){
+
+  .navbar nav,
+  header nav,
+  nav{
+    display:flex !important;
+    visibility:visible !important;
+    opacity:1 !important;
+    width:100% !important;
+    max-width:100% !important;
+    overflow-x:auto !important;
+    gap:10px !important;
+    padding:8px 0 4px !important;
+  }
+
+  .navbar{
+    position:sticky !important;
+    top:0 !important;
+    z-index:99999 !important;
+    flex-direction:column !important;
+    align-items:flex-start !important;
+    background:rgba(0,0,0,.85) !important;
+  }
+
+  .navbar nav a,
+  nav a{
+    display:inline-flex !important;
+    flex:0 0 auto !important;
+    color:white !important;
+    font-size:.85rem !important;
+    padding:8px 12px !important;
+    border-radius:999px !important;
+    background:rgba(255,255,255,.06) !important;
+    border:1px solid rgba(255,255,255,.1) !important;
+  }
+
+}
