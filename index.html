@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kubo Bar | Palermo</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+
+<div class="kubo-assistant">
+  <button class="assistant-toggle" id="assistantToggle">
+    ☺
+  </button>
+
+  <div class="assistant-panel" id="assistantPanel">
+    <div class="assistant-top">
+      <div>
+        <span>KUBO ASSISTANT</span>
+        <h3>Tu noche</h3>
+      </div>
+
+      <button id="assistantClose">×</button>
+    </div>
+
+    <p class="assistant-message">
+      Vengo a que puedas disfrutar tranquilo de los mejores tragos y no tengas que pensar. 😊
+    </p>
+
+    <div class="assistant-items" id="assistantItems">
+      <p class="empty-cart">Tocá productos del menú para sumarlos.</p>
+    </div>
+
+    <div class="assistant-total">
+      <span>Total estimado</span>
+      <strong id="assistantTotal">$0</strong>
+    </div>
+
+<button class="assistant-order" id="assistantOrder">
+  Armar pedido
+</button>
+
+    <button class="assistant-reset" id="assistantReset">
+      Reiniciar noche
+    </button>
+  </div>
+</div>
+
+<body>
+
+  <div class="noise"></div>
+  <div class="red-glow"></div>
+
+  <header class="navbar">
+    <div class="logo">KUBO</div>
+
+    <nav>
+      <a href="menu.html">Menú</a>
+      <a href="tragos.html">Tragos</a>
+      <a href="horarios.html">Horarios</a>
+      <a href="reservas.html">Reservas</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <span class="tag">PALERMO · BAR · COCKTAILS</span>
+
+      <h1>
+        Donde la noche<br>
+        cobra vida.
+      </h1>
+
+      <p>
+        Tragos de autor, música, encuentros y una experiencia nocturna
+        pensada para disfrutar hasta tarde.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="btn primary" href="reservas.html">
+          Reservar mesa
+        </a>
+
+        <a class="btn secondary" href="menu.html">
+          Ver menú
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="img/kubo-hero.jpg" alt="Kubo Palermo">
+
+      <div class="hero-image-info">
+        <span>📍 Serrano 1556</span>
+        <p>Palermo · Buenos Aires</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
+<footer class="footer">
+
+  <p>
+    Experiencias digitales diseñadas para dejar huella.
+  </p>
+
+  <span>
+    Creado por <strong>NEXORA</strong>
+  </span>
+
+</footer>

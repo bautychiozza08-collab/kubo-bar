@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kubo | Horarios</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">KUBO</div>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="menu.html">Menú</a>
+<a href="tragos.html">Tragos</a>
+<a href="horarios.html">Horarios</a>
+<a href="reservas.html">Reservas</a>
+</nav>
+
+</header>
+
+<section class="hours-page">
+
+<div class="hours-card">
+
+<span>LUNES A JUEVES</span>
+
+<h2>
+16:00
+</h2>
+
+<div class="arrow">↓</div>
+
+<h2>
+03:00
+</h2>
+
+</div>
+
+<div class="hours-card">
+
+<span>VIERNES Y SÁBADOS</span>
+
+<h2>
+10:00
+</h2>
+
+<div class="arrow">↓</div>
+
+<h2>
+05:00
+</h2>
+
+</div>
+
+<div class="hours-card">
+
+<span>DOMINGOS</span>
+
+<h2>
+10:00
+</h2>
+
+<div class="arrow">↓</div>
+
+<h2>
+03:00
+</h2>
+
+</div>
+
+</section>
+
+<script src="app.js"></script>
+
+<div class="kubo-assistant">
+  <button class="assistant-toggle" id="assistantToggle">
+    ☺
+  </button>
+
+  <div class="assistant-panel" id="assistantPanel">
+    <div class="assistant-top">
+      <div>
+        <span>KUBO ASSISTANT</span>
+        <h3>Tu noche</h3>
+      </div>
+
+      <button id="assistantClose">×</button>
+    </div>
+
+    <p class="assistant-message">
+      Vengo a que puedas disfrutar tranquilo de los mejores tragos y no tengas que pensar. 😊
+    </p>
+
+    <div class="assistant-items" id="assistantItems">
+      <p class="empty-cart">Tocá productos del menú para sumarlos.</p>
+    </div>
+
+    <div class="assistant-total">
+      <span>Total estimado</span>
+      <strong id="assistantTotal">$0</strong>
+    </div>
+
+<button class="assistant-order" id="assistantOrder">
+  Armar pedido
+</button>
+
+    <button class="assistant-reset" id="assistantReset">
+      Reiniciar noche
+    </button>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Kubo | Tragos</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">KUBO</div>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="tragos.html">Tragos</a>
+    <a href="horarios.html">Horarios</a>
+    <a href="reservas.html">Reservas</a>
+  </nav>
+</header>
+
+<section class="page-hero drinks-hero">
+  <span class="section-tag">TRAGOS DE AUTOR</span>
+
+  <h1>La firma de la casa.</h1>
+
+  <p>
+    Cócteles intensos, frescos y con identidad Kubo.
+    Pensados para arrancar, brindar y vivir la noche.
+  </p>
+</section>
+
+<section class="cocktail-page">
+
+  <div class="cocktail-card featured-cocktail">
+    <span>01</span>
+    <h2>Spicy Kubo</h2>
+    <p>Un trago intenso, picante y con carácter. Ideal para quienes buscan una experiencia distinta.</p>
+    <strong>$15.000</strong>
+  </div>
+
+  <div class="cocktail-card">
+    <span>02</span>
+    <h2>Dame un Tiki</h2>
+    <p>Fresco, frutal y tropical. Perfecto para compartir y levantar la noche.</p>
+    <strong>$15.000</strong>
+  </div>
+
+  <div class="cocktail-card">
+    <span>03</span>
+    <h2>So Fine So Fresh</h2>
+    <p>Moderno, liviano y refrescante. Un clásico de la casa para volver a pedir.</p>
+    <strong>$15.000</strong>
+  </div>
+
+  <div class="cocktail-card">
+    <span>04</span>
+    <h2>Tarde de Verano</h2>
+    <p>Suave, colorido y con notas tropicales. Una opción perfecta para disfrutar sin apuro.</p>
+    <strong>$15.000</strong>
+  </div>
+
+  <div class="cocktail-card">
+    <span>05</span>
+    <h2>Marga</h2>
+    <p>Una versión elegante y vibrante para los amantes de los sabores cítricos.</p>
+    <strong>$15.000</strong>
+  </div>
+
+</section>
+
+<section class="cta-strip">
+  <h2>¿Ya sabés cuál vas a pedir?</h2>
+  <a href="reservas.html" class="btn primary">Reservar mesa</a>
+</section>
+
+<footer>
+  <p>KUBO BAR · PALERMO</p>
+</footer>
+
+<script src="app.js"></script>
+
+<div class="kubo-assistant">
+  <button class="assistant-toggle" id="assistantToggle">
+    ☺
+  </button>
+
+  <div class="assistant-panel" id="assistantPanel">
+    <div class="assistant-top">
+      <div>
+        <span>KUBO ASSISTANT</span>
+        <h3>Tu noche</h3>
+      </div>
+
+      <button id="assistantClose">×</button>
+    </div>
+
+    <p class="assistant-message">
+      Vengo a que puedas disfrutar tranquilo de los mejores tragos y no tengas que pensar. 😊
+    </p>
+
+    <div class="assistant-items" id="assistantItems">
+      <p class="empty-cart">Tocá productos del menú para sumarlos.</p>
+    </div>
+
+    <div class="assistant-total">
+      <span>Total estimado</span>
+      <strong id="assistantTotal">$0</strong>
+    </div>
+
+<button class="assistant-order" id="assistantOrder">
+  Armar pedido
+</button>
+
+    <button class="assistant-reset" id="assistantReset">
+      Reiniciar noche
+    </button>
+  </div>
+</div>
+
+</body>
+</html>
