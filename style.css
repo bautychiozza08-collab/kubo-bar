@@ -1983,3 +1983,141 @@ footer span{
   }
 
 }
+/* =========================
+   EVENTS GALLERY
+========================= */
+
+.events-gallery{
+  padding:0 8% 120px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.event-card{
+  position:relative;
+  min-height:520px;
+  border-radius:34px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.08);
+  background:#120000;
+  box-shadow:0 30px 90px rgba(0,0,0,.45);
+}
+
+.event-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  filter:brightness(.72);
+  transition:.7s;
+}
+
+.event-card:hover img{
+  transform:scale(1.06);
+  filter:brightness(.9);
+}
+
+.event-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(
+      to top,
+      rgba(0,0,0,.9),
+      rgba(0,0,0,.15)
+    );
+  z-index:1;
+}
+
+.event-card div{
+  position:absolute;
+  left:28px;
+  right:28px;
+  bottom:28px;
+  z-index:2;
+}
+
+.event-card span{
+  color:#ff4444;
+  letter-spacing:3px;
+  font-weight:900;
+  font-size:.8rem;
+}
+
+.event-card h2{
+  font-size:2.4rem;
+  margin:12px 0;
+}
+
+.event-card p{
+  color:#ddd;
+  line-height:1.6;
+}
+
+@media(max-width:900px){
+  .events-gallery{
+    grid-template-columns:1fr;
+  }
+
+  .event-card{
+    min-height:420px;
+  }
+}
+.event-card video{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  filter:brightness(.75);
+  transition:.8s;
+}
+
+.event-card:hover video{
+  transform:scale(1.05);
+  filter:brightness(.95);
+}
+
+.event-info{
+  position:absolute;
+  bottom:30px;
+  left:30px;
+  right:30px;
+  z-index:5;
+}
+
+.event-info span{
+  color:#ff4444;
+  font-size:.8rem;
+  font-weight:800;
+  letter-spacing:3px;
+}
+
+.event-info h2{
+  margin-top:10px;
+  font-size:2.2rem;
+}
+
+.event-info p{
+  margin-top:10px;
+  color:#ddd;
+  line-height:1.6;
+}
+.event-card video{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:0;
+}
+
+.event-card::before{
+  z-index:1;
+}
+
+.event-card .event-info{
+  position:absolute;
+  z-index:2;
+}
